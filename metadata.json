@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Horizon Flight Simulator",
+  "description": "A photorealistic 3D browser flight simulator with Rayleigh/Mie atmospheric scattering, custom ocean shaders, volumetric clouds, procedural PBR aircraft and coastal terrain, and decoupled aerodynamics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
